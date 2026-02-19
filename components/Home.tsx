@@ -10,7 +10,6 @@ import TechStack from './TechStack';
 import Services from './Services';
 import Portfolio from './Portfolio';
 import Testimonials from './Testimonials';
-import Process from './Process';
 import Contact from './Contact';
 import About from './About';
 import Footer from './Footer';
@@ -32,7 +31,6 @@ const Home: React.FC = () => {
                     <Portfolio />
                     <Services />
                     <Testimonials />
-                    <Process />
                     <Contact />
                 </main>
                 <Footer />

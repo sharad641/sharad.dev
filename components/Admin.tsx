@@ -224,6 +224,9 @@ const Admin: React.FC = () => {
                 } else {
                     setBookings([]);
                 }
+            }, (error) => {
+                console.error("Error fetching bookings:", error);
+                toast.error(`Error loading bookings: ${error.message}`);
             });
         }
     }, [user]);
@@ -242,6 +245,9 @@ const Admin: React.FC = () => {
                 } else {
                     setMessages([]);
                 }
+            }, (error) => {
+                console.error("Error fetching messages:", error);
+                toast.error(`Error loading messages: ${error.message}`);
             });
         }
     }, [user]);
@@ -262,6 +268,9 @@ const Admin: React.FC = () => {
             } else {
                 setProjects([]);
             }
+        }, (error) => {
+            console.error("Error fetching projects:", error);
+            toast.error(`Error loading projects: ${error.message}`);
         });
     }, [user]);
 
@@ -282,6 +291,9 @@ const Admin: React.FC = () => {
             } else {
                 setTestimonials([]);
             }
+        }, (error) => {
+            console.error("Error fetching testimonials:", error);
+            toast.error(`Error loading testimonials: ${error.message}`);
         });
     }, [user]);
 
@@ -706,7 +718,7 @@ const Admin: React.FC = () => {
     // --- Sub-components (Internal) ---
 
     const Sidebar = () => (
-        <aside className="hidden md:flex w-64 flex-col border-r border-white/5 bg-[#050505]/80 backdrop-blur-2xl h-screen fixed left-0 top-0 z-40 relative overflow-hidden">
+        <aside className="hidden md:flex w-64 flex-col border-r border-white/5 bg-[#050505]/80 backdrop-blur-2xl h-screen fixed left-0 top-0 z-40 overflow-hidden">
             {/* Background Decoration */}
             <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top_left,_var(--tw-gradient-stops))] from-indigo-900/10 via-black/0 to-black/0 pointer-events-none"></div>
 
@@ -945,7 +957,7 @@ const Admin: React.FC = () => {
                         <h3 className="text-white font-bold mb-6 flex items-center gap-2">
                             <Activity className="w-4 h-4 text-purple-400" /> Project Allocations
                         </h3>
-                        <div className="flex-1 min-h-[250px] relative">
+                        <div className="h-[300px] w-full relative">
                             {projectStatusData.length > 0 ? (
                                 <ResponsiveContainer width="100%" height="100%">
                                     <PieChart>

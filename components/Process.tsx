@@ -27,27 +27,8 @@ const Process: React.FC = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
                 {/* Section Header */}
-                <div className="text-center mb-24 max-w-3xl mx-auto">
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                    >
-                        <h2 className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-indigo-400 text-xs font-mono mb-6 uppercase tracking-wider">
-                            <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 animate-pulse"></span>
-                            Execution Protocol
-                        </h2>
-                        <h3 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight tracking-tight">
-                            Precision <br />
-                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-indigo-200 to-indigo-500">
-                                Engineering
-                            </span>
-                        </h3>
-                        <p className="text-zinc-400 text-lg leading-relaxed">
-                            A systematic approach to building scalable, high-performance software.
-                        </p>
-                    </motion.div>
-                </div>
+                {/* Section Header Removed */}
+
 
                 {/* Timeline Container */}
                 <div className="relative">
@@ -134,28 +115,8 @@ const Process: React.FC = () => {
                     </div>
                 </div>
 
-                {/* Final Call to Action */}
-                <motion.div
-                    initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
-                    viewport={{ once: true }}
-                    className="mt-32 text-center"
-                >
-                    <button
-                        onClick={() => {
-                            if (user) {
-                                window.location.href = '/dashboard';
-                            } else {
-                                signInWithGoogle();
-                            }
-                        }}
-                        className="group relative inline-flex items-center gap-2 px-8 py-4 bg-zinc-900 border border-white/10 rounded-full overflow-hidden hover:border-indigo-500/50 transition-all duration-300"
-                    >
-                        <div className="absolute inset-0 bg-indigo-500/10 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
-                        <span className="relative z-10 font-bold text-white">Start Your Journey</span>
-                        <ArrowRight className="relative z-10 w-5 h-5 text-indigo-400 group-hover:translate-x-1 transition-transform" />
-                    </button>
-                </motion.div>
+                {/* Final Call to Action Removed */}
+
             </div>
         </section>
     );

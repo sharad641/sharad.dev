@@ -21,7 +21,6 @@ import { Service, Project, Testimonial, FAQItem, NavItem, WhyChooseMeItem } from
 export const NAV_ITEMS: NavItem[] = [
     { label: 'Work', href: '#portfolio' },
     { label: 'Services', href: '#services' },
-    { label: 'Process', href: '#process' },
     { label: 'About', href: '#about' },
     { label: 'Book Call', href: '#contact' },
 ];
@@ -177,32 +176,7 @@ export const FAQS: FAQItem[] = [
     }
 ];
 
-export const PROCESS_STEPS = [
-    {
-        number: '01',
-        title: 'Discovery',
-        description: 'We discuss your idea and business goals. I help you figure out exactly what needs to be built.',
-        icon: Search
-    },
-    {
-        number: '02',
-        title: 'Planning',
-        description: 'I create a clear plan and design. We confirm everything before writing a single line of code.',
-        icon: Layout
-    },
-    {
-        number: '03',
-        title: 'Development',
-        description: 'I build your project using modern tools. You get regular updates and can see progress weekly.',
-        icon: Zap
-    },
-    {
-        number: '04',
-        title: 'Launch',
-        description: 'We test everything, launch it to the world, and I verify it runs smoothly with real users.',
-        icon: TrendingUp
-    }
-];
+export const PROCESS_STEPS = [];
 
 export const ABOUT_CONTENT = {
     title: "About Me",
