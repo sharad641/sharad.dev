@@ -70,7 +70,7 @@ const ProjectDetails: React.FC = () => {
                             </p>
 
                             <div className="flex flex-wrap gap-4 mb-10">
-                                {project.link && (
+                                {project.link && project.link !== '#' && (
                                     <a
                                         href={project.link}
                                         target="_blank"

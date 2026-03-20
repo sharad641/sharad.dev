@@ -164,12 +164,14 @@ const Portfolio: React.FC = () => {
 
                                     {/* Buttons */}
                                     <div className="flex gap-4">
-                                        <a
-                                            href={project.link || "#"}
-                                            className="px-8 py-3 bg-white text-black rounded-full font-bold hover:bg-zinc-200 transition-colors inline-flex items-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.2)]"
-                                        >
-                                            <Globe className="w-4 h-4" /> Live Demo
-                                        </a>
+                                        {project.link && project.link !== '#' && (
+                                            <a
+                                                href={project.link}
+                                                className="px-8 py-3 bg-white text-black rounded-full font-bold hover:bg-zinc-200 transition-colors inline-flex items-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.2)]"
+                                            >
+                                                <Globe className="w-4 h-4" /> Live Demo
+                                            </a>
+                                        )}
                                         {project.github && (
                                             <a
                                                 href={project.github}

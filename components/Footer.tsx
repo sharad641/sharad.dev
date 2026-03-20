@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Github, Twitter, Linkedin, Terminal, Lock, ArrowRight, Mail } from 'lucide-react';
+import { Github, Twitter, Linkedin, Terminal, Lock, ArrowRight, Mail, MessageCircle } from 'lucide-react';
 import { useAuth } from './AuthContext';
 
 const Footer: React.FC = () => {
@@ -22,23 +22,27 @@ const Footer: React.FC = () => {
             I'm currently available for new projects. Let's discuss how we can engineer your vision into reality.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <button
-              onClick={() => {
-                if (user) {
-                  window.location.href = '/dashboard';
-                } else {
-                  signInWithGoogle();
-                }
-              }}
+            <a
+              href="https://wa.me/6364060716"
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-modern px-8 py-4 bg-white text-black font-bold rounded-full hover:bg-zinc-200 transition-all hover:scale-105 flex items-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.3)]"
             >
               Start a Project <ArrowRight className="w-5 h-5" />
-            </button>
+            </a>
             <a
               href="mailto:sharadpatil02003@gmail.com"
               className="px-8 py-4 bg-zinc-900 text-white font-medium rounded-full border border-zinc-800 hover:bg-zinc-800 transition-all flex items-center gap-2 hover:border-zinc-700"
             >
               <Mail className="w-5 h-5" /> sharadpatil02003@gmail.com
+            </a>
+            <a
+              href="https://wa.me/6364060716"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-8 py-4 bg-zinc-900 text-white font-medium rounded-full border border-zinc-800 hover:bg-green-900/30 transition-all flex items-center gap-2 hover:border-green-500/50"
+            >
+              <MessageCircle className="w-5 h-5 text-green-400" /> WhatsApp
             </a>
           </div>
         </div>

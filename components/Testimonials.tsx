@@ -37,8 +37,8 @@ const Testimonials: React.FC = () => {
         });
     }, []);
 
-    // Merge dynamic testimonials with static ones, prioritizing dynamic
-    const displayTestimonials = dynamicTestimonials.length > 0 ? dynamicTestimonials : TESTIMONIALS;
+    // Merge dynamic testimonials with static ones
+    const displayTestimonials = [...dynamicTestimonials, ...TESTIMONIALS].slice(0, 6);
 
     return (
         <section className="py-24 bg-black relative overflow-hidden">

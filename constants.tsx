@@ -141,19 +141,27 @@ export const PROJECTS: Project[] = [
 export const TESTIMONIALS: Testimonial[] = [
     {
         id: '1',
-        name: 'Sarah Jenkins',
-        role: 'Founder',
-        company: 'HealthTech AI',
-        content: "Sharad is amazing. He spotted technical issues we missed and fixed them before they became problems. Highly recommended.",
-        image: 'https://picsum.photos/100/100?random=1'
+        name: 'Rahul K.',
+        role: 'Final Year Student',
+        company: 'RV College of Engineering',
+        content: "Sharad is an exceptional full-stack developer. His technical insights and mentorship helped us build a highly scalable platform for our college symposium. Truly a premium experience.",
+        image: 'https://picsum.photos/100/100?random=3'
     },
     {
         id: '2',
-        name: 'David Chen',
-        role: 'CTO',
-        company: 'FinFlow',
-        content: "We needed to handle more users, fast. Sharad upgraded our system in just 3 weeks. It works perfectly now.",
-        image: 'https://picsum.photos/100/100?random=2'
+        name: 'Sneha Rao',
+        role: 'Alumni',
+        company: 'PES University',
+        content: "We needed our legacy application revamped in record time. Sharad not only delivered an ultra-fast, modern UI but also optimized the backend architecture. Fantastic execution.",
+        image: 'https://picsum.photos/100/100?random=4'
+    },
+    {
+        id: '3',
+        name: 'Dr. Vivek Sharma',
+        role: 'Assistant Professor',
+        company: 'BMS College of Engineering',
+        content: "Sharad's ability to architect advanced, future-proof systems is remarkable. He successfully integrated AI features into our department's research portal with an intuitive interface.",
+        image: 'https://picsum.photos/100/100?random=5'
     }
 ];
 

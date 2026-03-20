@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Mail, MapPin, CheckCircle2, ArrowRight, X, Calendar, Clock, ChevronRight, Zap, Code, TrendingUp, ChevronLeft, Check, HelpCircle } from 'lucide-react';
+import { Mail, MapPin, CheckCircle2, ArrowRight, X, Calendar, Clock, ChevronRight, Zap, Code, TrendingUp, ChevronLeft, Check, HelpCircle, MessageCircle } from 'lucide-react';
 import MagicBorder from './MagicBorder';
 import { motion, AnimatePresence } from 'framer-motion';
 import MagneticButton from './MagneticButton';
@@ -187,19 +187,15 @@ const Contact: React.FC = () => {
                         className="flex flex-col sm:flex-row gap-5"
                     >
                         <MagneticButton>
-                            <button
-                                onClick={() => {
-                                    if (user) {
-                                        window.location.href = '/dashboard';
-                                    } else {
-                                        signInWithGoogle();
-                                    }
-                                }}
+                            <a
+                                href="https://wa.me/6364060716"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="btn-modern px-8 py-4 text-lg font-bold rounded-full transition-all shadow-[0_0_40px_-10px_rgba(255,255,255,0.3)] flex items-center justify-center gap-2 bg-white text-black hover:bg-zinc-200"
                             >
                                 Start Project Inquiry
                                 <ArrowRight className="w-5 h-5" />
-                            </button>
+                            </a>
                         </MagneticButton>
                         <MagneticButton>
                             <a
@@ -207,6 +203,16 @@ const Contact: React.FC = () => {
                                 className="px-8 py-4 bg-transparent border border-white/20 text-white text-lg font-medium rounded-full hover:bg-white/5 transition-all flex items-center justify-center gap-2 backdrop-blur-sm"
                             >
                                 <Mail className="w-5 h-5" /> Transmission
+                            </a>
+                        </MagneticButton>
+                        <MagneticButton>
+                            <a
+                                href="https://wa.me/6364060716"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="px-8 py-4 bg-transparent border border-white/20 text-white text-lg font-medium rounded-full hover:bg-green-500/10 hover:border-green-500/50 transition-all flex items-center justify-center gap-2 backdrop-blur-sm"
+                            >
+                                <MessageCircle className="w-5 h-5 text-green-400" /> WhatsApp
                             </a>
                         </MagneticButton>
                     </motion.div>

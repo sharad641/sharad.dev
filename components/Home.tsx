@@ -9,7 +9,6 @@ import CommandPalette from './CommandPalette';
 import TechStack from './TechStack';
 import Services from './Services';
 import Portfolio from './Portfolio';
-import Testimonials from './Testimonials';
 import Contact from './Contact';
 import About from './About';
 import Footer from './Footer';
@@ -30,7 +29,6 @@ const Home: React.FC = () => {
                     <About />
                     <Portfolio />
                     <Services />
-                    <Testimonials />
                     <Contact />
                 </main>
                 <Footer />
